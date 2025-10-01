@@ -49,11 +49,11 @@ cd math-cv-equation-solver
 
 ### 2. Create and activate a virtual environment
 
-# On Windows:
+On Windows:
 python -m venv venv
 venv\Scripts\activate
 
-# On macOS/Linux:
+On macOS/Linux:
 python3 -m venv venv
 source venv/bin/activate
 
@@ -69,3 +69,6 @@ jupyter notebook
 
 Once in the browser, navigate to CNN.ipynb to view the source code. Then you need to change the
 kernel to "Python (venv)". Now you can run the cells sequentially to reproduce results!
+
+Note that I had to remove /data folder since it was too large to push to github. If you would
+like to recreate, download the EMNIST dataset and add it to Project_code/data directory
